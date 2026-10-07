@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Extend of types and interfaces"
 tags: ["typescript"]
 ---

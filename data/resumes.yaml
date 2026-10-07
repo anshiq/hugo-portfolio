@@ -1,3 +1,4 @@
+default: "3"
 resumes:
   1:
     filename: "01_fullStack_no_java.pdf"
@@ -5,3 +6,6 @@ resumes:
   2:
     filename: "02_fullStack_with_java.pdf"
     title: "Java Full Stack"
+  3:
+    filename: "CyberSecurity.pdf"
+    title: "Cyber Security"

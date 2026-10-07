@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Arrays in ts"
 tags: ["typescript"]
 ---

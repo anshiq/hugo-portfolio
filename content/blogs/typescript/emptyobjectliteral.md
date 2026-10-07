@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Empty Object Literal"
 tags: ["typescript"]
 ---

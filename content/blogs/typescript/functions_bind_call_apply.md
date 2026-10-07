@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Function Bing Call Apply"
 tags: ["typescript"]
 ---

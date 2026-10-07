@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Quick Notes"
 weight: 2
 tags: ["typescript"]

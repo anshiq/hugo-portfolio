@@ -1,4 +1,5 @@
 ---
+draft: true
 date: '2026-04-05T12:49:24+05:30'
 title: 'Setup Pharo VM Development Environment on macOS'
 ---

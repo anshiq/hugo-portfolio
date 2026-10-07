@@ -1,5 +1,6 @@
 {{ $resumes := index .Site.Data "resumes" }}
 {{ $resumesMap := $resumes.resumes }}
+{{ $defaultResume := $resumes.default | default "1" }}
 
 <div id="resume-container">
   <p>Loading resume...</p>
@@ -7,7 +8,8 @@
 
 <script>
 (function() {
-  var SESSION_KEY = 'resumeNum';
+  var SESSION_KEY = 'resumeNumV2';
+  var DEFAULT_RESUME = "{{ $defaultResume }}";
 
   // Resume mapping injected at Hugo compile time.
   // Keys are strings to match URLSearchParams.get() output.
@@ -32,10 +34,10 @@
     sessionStorage.setItem(SESSION_KEY, resumeNum);
   } else {
     // No param — restore from session if available
-    resumeNum = sessionStorage.getItem(SESSION_KEY) || '1';
+    resumeNum = sessionStorage.getItem(SESSION_KEY) || DEFAULT_RESUME;
   }
 
-  var resume = resumes[resumeNum] || resumes['1'];
+  var resume = resumes[resumeNum] || resumes[DEFAULT_RESUME];
 
   if (resume) {
     container.innerHTML =
